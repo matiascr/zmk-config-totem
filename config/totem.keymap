@@ -91,6 +91,15 @@
         };
     };
 
+    // Hold Space (NAV) + Enter (SYM) together for FUN, one thumb on each side.
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+        nav_sym_fun {
+            if-layers = <NAV SYM>;
+            then-layer = <FUN>;
+        };
+    };
+
     macros {
         arrow_thin: arrow_thin {
             compatible = "zmk,behavior-macro";
@@ -123,7 +132,7 @@
                      &kp ESC          &kp M_BACK       &kp M_MCTRL      &kp M_FWD         &kp M_SPOTL     &kp M_LN_BEG &kp PG_DN       &kp PG_UP        &kp M_LN_END     &kp M_DEL_WD
                      &sk LCTRL        &sk LALT         &sk LGUI         &sk LSHFT         &sk HYPER       &kp LEFT   &kp DOWN          &kp UP           &kp RIGHT        &kp DEL
     &none            &kp M_UNDO       &kp M_CUT        &kp M_COPY       &kp M_PASTE       &kp M_REDO      &kp M_WD_L &kp M_DOC_BOT     &kp M_DOC_TOP    &kp M_WD_R       &none           &none
-                                      &trans           &trans           &trans            &kp BSPC        &kp RET    &kp DEL
+                                      &trans           &trans           &trans            &kp BSPC        &trans     &kp DEL
             >;
         };
 
@@ -182,7 +191,7 @@
             bindings = <
                      &kp N1           &kp N2           &kp N3           &kp N4            &kp T           &kp F1     &kp F2            &kp F3           &kp F4           &kp F5
                      &trans           &kp LEFT         &kp UP           &kp RIGHT         &kp G           &kp F6     &kp F7            &kp F8           &kp F9           &kp F10
-    &trans           &kp N5           &kp I            &kp DOWN         &kp M             &kp B           &kp N6     &kp N7            &kp N8           &kp N9           &kp N0          &kp F11
+    &to BASE         &kp N5           &kp I            &kp DOWN         &kp M             &kp B           &kp N6     &kp N7            &kp N8           &kp N9           &kp N0          &kp F11
                                       &trans           &trans           &trans            &kp LGUI        &trans     &trans
             >;
         };

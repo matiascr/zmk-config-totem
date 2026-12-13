@@ -19,7 +19,7 @@ Arrows sit where H J K L are on QWERTY.
        Esc    ⌘[back  MissCtl ⌘]fwd Spotlight | LineStart PgDn  PgUp  LineEnd  ⌥⌫(del word)
       os-⌃   os-⌥   os-⌘   os-⇧    os-✦      |    ←       ↓     ↑      →      Del
   ·   Undo    Cut    Copy   Paste   Redo     |  Word←   DocEnd DocTop Word→    ·    ·
-                ·      ·     [held]          |  Bksp   Enter   Del
+                ·      ·     [held]          |  Bksp  SYM/Ent  Del
 ```
 
 ## NUM (hold Backspace) – numpad on the left
@@ -38,14 +38,15 @@ Top row is the shifted number row. Parens moved one key left so `[ ]` and `{ }` 
  ->      ~      _      +      |      "   |  =>      ·      {      }      ·      ·
 ```
 
-## FUN (hold Tab)
+## FUN (hold Tab, or hold Space + Enter together)
 ```
        BT0    BT1    BT2    BT3   BTclr  |   ·     F7     F8     F9    F12
       Prev   Vol-   Play   Vol+   Next   |   ·     F4     F5     F6    F11
 Boot  Mute   Bri-   Bri+   ⌘⇧4   →GAME   |   ·     F1     F2     F3    F10   Boot
 ```
 
-## GAME (QWERTY, Windows bindings, toggled from FUN)
+## GAME (QWERTY, Windows bindings)
+Turn on with the left hand only: hold Tab, tap the key under F (Game). It stays on until you leave it: right outer thumb, or the left outer key while holding GFN.
 Left side is QWERTY shifted one column right. W sits on the middle finger's home key, S below it and X above it, so the middle finger rests instead of reaching. A and D on ring and index. Pinky gets Tab/Shift/Ctrl. Modifiers are plain Ctrl, Alt and Win, no hold-taps, so no lag.
 ```
        Tab     Q      X      E      R    |   Y      U      I      O      P
@@ -57,7 +58,7 @@ GFN (hold left-middle thumb): arrows on the W/A/S/D keys, T G B on the index-str
 ```
          1      2      3      4      T   |  F1..F5
          ·      ←      ↑      →      G   |  F6..F10
-  ·      5      I      ↓      M      B   |  6 7 8 9 0  F11
+→BASE   5      I      ↓      M      B   |  6 7 8 9 0  F11
                 ·    [held]   ·          |  Win    ·     ·
 ```
 
