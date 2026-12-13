@@ -10,24 +10,16 @@ Legend: `ctl/A` = tap A, hold Ctrl. `⌘ ⌥ ⌃ ⇧` = Cmd, Opt, Ctrl, Shift. `
          Q      W      F      P      B   |   J      L      U      Y      '
        ⌃/A    ⌥/R    ⌘/S    ⇧/T      G   |   M    ⇧/N    ⌘/E    ⌥/I    ⌃/O
 FUN/-    Z      X      C      D      V   |   K      H      ,      .      /      ;
-            ✦/Esc  SYM/Tab NAV/Spc       |   Bksp  NUM/Ent  ✦/Del
+            ✦/Esc  SYM/Tab  Space        |   Bksp  NUM/Ent  ✦/Del
 ```
 
-## NAV (hold Space) – Mac editing + shortcuts, vim arrows
-Arrows sit where H J K L are on QWERTY.
+## NUM (hold Enter, right middle thumb) – numpad left, vim nav right
+Arrows sit where H J K L are on QWERTY. Mac jumps around them.
 ```
-       Esc    ⌘[back  MissCtl ⌘]fwd Spotlight | LineStart PgDn  PgUp  LineEnd  ⌥⌫(del word)
-      os-⌃   os-⌥   os-⌘   os-⇧    os-✦      |    ←       ↓     ↑      →      Del
-  ·   Undo    Cut    Copy   Paste   Redo     |  Word←   DocEnd DocTop Word→    ·    ·
-                ·      ·     [held]          |  Bksp   Enter   Del
-```
-
-## NUM (hold Enter, right middle thumb) – numpad on the left
-```
-         *      7      8      9      +   |   ·      ·      ·      ·      ·
-         /      4      5      6      -   |   ·      ⇧      ⌘      ⌥      ⌃
-  ,      :      1      2      3      =   |   ·      ·      ·      ·      ·      ·
-                .   (SYM→FUN)  0          |  Bksp  [held]    ·
+         *      7      8      9      +   | LineStart PgDn  PgUp  LineEnd  ⌥⌫(del word)
+         /      4      5      6      -   |    ←       ↓     ↑      →      Del
+  ,      :      1      2      3      =   |  Word←   DocEnd DocTop Word→   ⌘[back ⌘]fwd
+                .   (SYM→FUN)  0          |  Bksp  [held]   Del
 ```
 
 ## SYM (hold Tab, left middle thumb) – number-row order
@@ -65,9 +57,8 @@ GFN (hold left-middle thumb): arrows on the W/A/S/D keys, T G B on the index-str
 
 ## Why this design
 - **Timeless home-row mods** (urob): mods only fire when the next key is on the other hand and you weren't mid-typing, which avoids most misfires that make HRMs annoying. Same order on both hands.
-- **One-shot mods on NAV** (Callum/Seniply idea): hold Space with the left thumb, tap ⌘ then a key. A second, misfire-free way into any shortcut, and Undo/Cut/Copy/Paste sit right under the mods.
-- **Thumbs**: Symbols and Numbers sit on the mirrored middle thumb keys (Tab left, Enter right); hold both for Function. Nav is on the left thumb for the right-hand arrows. Backspace is a plain key with no lag. Function is also on the left pinky so the gaming switch needs only the left hand.
-- **Numpad on the left, 0 on the thumb**: digits in a 3×3 block, the most common number entry pattern on 34-38 key boards.
+- **Thumbs**: Symbols and Numbers/Nav sit on the mirrored middle thumb keys (Tab left, Enter right); hold both for Function. Space and Backspace are plain keys with no lag. Function is also on the left pinky so the gaming switch needs only the left hand.
+- **Numbers and nav share a layer**: digits in a 3×3 block on the left with 0 on the thumb, vim arrows on the right. Mac shortcuts like ⌘C/⌘V use the home-row mods.
 - **Symbols** keep the number-row order you already know (Getreuer's layer was the v1 starting point), with every bracket pair stacked on the same two fingers.
 - **Hyper** on both outer thumbs (hold), so ✦+any letter works with either hand.
 

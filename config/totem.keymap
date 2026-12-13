@@ -1,7 +1,7 @@
 /*
  * GEIST Totem (38 keys) – ZMK keymap for Mat
  * Base: Colemak-DH with "timeless" home-row mods (urob-style)
- * Layers: BASE, NAV (Mac shortcuts + vim arrows), NUM, SYM, FUN, GAME, GFN
+ * Layers: BASE, NUM (numpad left + vim nav right), SYM, FUN, GAME, GFN
  *
  * Key positions:
  *        0  1  2  3  4     5  6  7  8  9
@@ -18,24 +18,16 @@
 #define BASE 0
 #define NUM  1
 #define SYM  2
-#define NAV  3
-#define FUN  4
-#define GAME 5
-#define GFN  6
+#define FUN  3
+#define GAME 4
+#define GFN  5
 
 // Hyper = Cmd + Shift + Ctrl + Opt
 #define HYPER LG(LS(LC(LALT)))
 
 // macOS helpers
-#define M_UNDO    LG(Z)
-#define M_CUT     LG(X)
-#define M_COPY    LG(C)
-#define M_PASTE   LG(V)
-#define M_REDO    LG(LS(Z))
 #define M_BACK    LG(LBKT)
 #define M_FWD     LG(RBKT)
-#define M_SPOTL   LG(SPACE)
-#define M_MCTRL   LC(UP)
 #define M_LN_BEG  LG(LEFT)
 #define M_LN_END  LG(RIGHT)
 #define M_WD_L    LA(LEFT)
@@ -123,17 +115,18 @@
                      &kp Q            &kp W            &kp F            &kp P             &kp B           &kp J      &kp L             &kp U            &kp Y            &kp SQT
                      &hml LCTRL A     &hml LALT R      &hml LGUI S      &hml LSHFT T      &kp G           &kp M      &hmr RSHFT N      &hmr RGUI E      &hmr RALT I      &hmr RCTRL O
     &lt FUN MINUS    &kp Z            &kp X            &kp C            &kp D             &kp V           &kp K      &kp H             &kp COMMA        &kp DOT          &kp FSLH        &kp SEMI
-                                      &mt HYPER ESC    &lt SYM TAB      &lt NAV SPACE     &kp BSPC        &lt NUM RET  &mt HYPER DEL
+                                      &mt HYPER ESC    &lt SYM TAB      &kp SPACE     &kp BSPC        &lt NUM RET  &mt HYPER DEL
             >;
         };
 
+        // Numpad on the left, vim-style navigation and Mac editing on the right.
         num_layer {
             display-name = "NUM";
             bindings = <
-                     &kp STAR         &kp N7           &kp N8           &kp N9            &kp PLUS        &none      &none             &none            &none            &none
-                     &kp FSLH         &kp N4           &kp N5           &kp N6            &kp MINUS       &none      &kp RSHFT         &kp RGUI         &kp RALT         &kp RCTRL
-    &kp COMMA        &kp COLON        &kp N1           &kp N2           &kp N3            &kp EQUAL       &none      &none             &none            &none            &none           &none
-                                      &kp DOT          &trans           &kp N0            &trans          &trans     &none
+                     &kp STAR         &kp N7           &kp N8           &kp N9            &kp PLUS        &kp M_LN_BEG &kp PG_DN       &kp PG_UP        &kp M_LN_END     &kp M_DEL_WD
+                     &kp FSLH         &kp N4           &kp N5           &kp N6            &kp MINUS       &kp LEFT   &kp DOWN          &kp UP           &kp RIGHT        &kp DEL
+    &kp COMMA        &kp COLON        &kp N1           &kp N2           &kp N3            &kp EQUAL       &kp M_WD_L &kp M_DOC_BOT     &kp M_DOC_TOP    &kp M_WD_R       &kp M_BACK      &kp M_FWD
+                                      &kp DOT          &trans           &kp N0            &trans          &trans     &kp DEL
             >;
         };
 
@@ -147,16 +140,6 @@
                      &kp GRAVE        &kp MINUS        &kp EQUAL        &kp BSLH          &kp COLON       &kp LT     &kp GT            &kp LBKT         &kp RBKT         &kp QMARK
     &arrow_thin      &kp TILDE        &kp UNDER        &kp PLUS         &kp PIPE          &kp DQT         &arrow_fat &none             &kp LBRC         &kp RBRC         &none           &none
                                       &trans           &trans           &trans            &trans          &trans     &none
-            >;
-        };
-
-        nav_layer {
-            display-name = "NAV";
-            bindings = <
-                     &kp ESC          &kp M_BACK       &kp M_MCTRL      &kp M_FWD         &kp M_SPOTL     &kp M_LN_BEG &kp PG_DN       &kp PG_UP        &kp M_LN_END     &kp M_DEL_WD
-                     &sk LCTRL        &sk LALT         &sk LGUI         &sk LSHFT         &sk HYPER       &kp LEFT   &kp DOWN          &kp UP           &kp RIGHT        &kp DEL
-    &none            &kp M_UNDO       &kp M_CUT        &kp M_COPY       &kp M_PASTE       &kp M_REDO      &kp M_WD_L &kp M_DOC_BOT     &kp M_DOC_TOP    &kp M_WD_R       &none           &none
-                                      &trans           &trans           &trans            &trans          &trans     &kp DEL
             >;
         };
 
