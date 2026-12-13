@@ -9,7 +9,7 @@ Legend: `ctl/A` = tap A, hold Ctrl. `⌘ ⌥ ⌃ ⇧` = Cmd, Opt, Ctrl, Shift. `
 ```
          Q      W      F      P      B   |   J      L      U      Y      '
        ⌃/A    ⌥/R    ⌘/S    ⇧/T      G   |   M    ⇧/N    ⌘/E    ⌥/I    ⌃/O
-  ·      Z      X      C      D      V   |   K      H      ,      .      /      ;
+  -      Z      X      C      D      V   |   K      H      ,      .      /      ;
             ✦/Esc  FUN/Tab NAV/Spc       |  NUM/Bksp SYM/Ent ✦/Del
 ```
 
