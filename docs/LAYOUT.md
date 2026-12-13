@@ -9,17 +9,17 @@ Legend: `ctl/A` = tap A, hold Ctrl. `⌘ ⌥ ⌃ ⇧` = Cmd, Opt, Ctrl, Shift. `
 ```
          Q      W      F      P      B   |   J      L      U      Y      '
        ⌃/A    ⌥/R    ⌘/S    ⇧/T      G   |   M    ⇧/N    ⌘/E    ⌥/I    ⌃/O
-  -      Z      X      C      D      V   |   K      H      ,      .      /      ;
-            ✦/Esc  FUN/Tab NAV/Spc       |  NUM/Bksp SYM/Ent ✦/Del
+FUN/-    Z      X      C      D      V   |   K      H      ,      .      /      ;
+            ✦/Esc    Tab   NAV/Spc       |  NUM/Bksp SYM/Ent ✦/Del
 ```
 
-## NAV (hold Space) – Mac editing + shortcuts, vim arrows
+## NAV (hold Space, or hold Bksp + Enter together in any order) – Mac editing + shortcuts, vim arrows
 Arrows sit where H J K L are on QWERTY.
 ```
        Esc    ⌘[back  MissCtl ⌘]fwd Spotlight | LineStart PgDn  PgUp  LineEnd  ⌥⌫(del word)
       os-⌃   os-⌥   os-⌘   os-⇧    os-✦      |    ←       ↓     ↑      →      Del
   ·   Undo    Cut    Copy   Paste   Redo     |  Word←   DocEnd DocTop Word→    ·    ·
-                ·      ·     [held]          |  Bksp  SYM/Ent  Del
+                ·      ·     [held]          |  [held] [held]  Del
 ```
 
 ## NUM (hold Backspace) – numpad on the left
@@ -38,15 +38,16 @@ Top row is the shifted number row. Parens moved one key left so `[ ]` and `{ }` 
  ->      ~      _      +      |      "   |  =>      ·      {      }      ·      ·
 ```
 
-## FUN (hold Tab, or hold Space + Enter together)
+## FUN (hold the left outer pinky key; tap it for -)
 ```
        BT0    BT1    BT2    BT3   BTclr  |   ·     F7     F8     F9    F12
       Prev   Vol-   Play   Vol+   Next   |   ·     F4     F5     F6    F11
-Boot  Mute   Bri-   Bri+   ⌘⇧4   →GAME   |   ·     F1     F2     F3    F10   Boot
+held  Mute   Bri-   Bri+   ⌘⇧4   →GAME   |   ·     F1     F2     F3    F10   Boot
+       Boot (left outer thumb)
 ```
 
 ## GAME (QWERTY, Windows bindings)
-Turn on with the left hand only: hold Tab, tap the key under F (Game). It stays on until you leave it: right outer thumb, or the left outer key while holding GFN.
+Turn on with the left hand only: hold the left outer pinky key, tap the key under F (Game). It stays on until you leave it: right outer thumb, or the left outer key while holding GFN.
 Left side is QWERTY shifted one column right. W sits on the middle finger's home key, S below it and X above it, so the middle finger rests instead of reaching. A and D on ring and index. Pinky gets Tab/Shift/Ctrl. Modifiers are plain Ctrl, Alt and Win, no hold-taps, so no lag.
 ```
        Tab     Q      X      E      R    |   Y      U      I      O      P
@@ -65,7 +66,7 @@ GFN (hold left-middle thumb): arrows on the W/A/S/D keys, T G B on the index-str
 ## Why this design
 - **Timeless home-row mods** (urob): mods only fire when the next key is on the other hand and you weren't mid-typing, which avoids most misfires that make HRMs annoying. Same order on both hands.
 - **One-shot mods on NAV** (Callum/Seniply idea): hold Space with the left thumb, tap ⌘ then a key. A second, misfire-free way into any shortcut, and Undo/Cut/Copy/Paste sit right under the mods.
-- **Miryoku-style thumbs**: left thumb holds the layer for right-hand keys (NAV) and vice versa (NUM, SYM), so you never use the same hand for layer + key.
+- **Thumbs**: left thumb holds Nav for the right hand; right thumb holds Numbers and Symbols for the left hand, and both together give Nav. Function is on the left pinky so the gaming switch needs only the left hand.
 - **Numpad on the left, 0 on the thumb**: digits in a 3×3 block, the most common number entry pattern on 34-38 key boards.
 - **Symbols** keep the number-row order you already know (Getreuer's layer was the v1 starting point), with every bracket pair stacked on the same two fingers.
 - **Hyper** on both outer thumbs (hold), so ✦+any letter works with either hand.
