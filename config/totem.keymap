@@ -91,13 +91,13 @@
         };
     };
 
-    // Hold Bksp (NUM) + Enter (SYM) together, in any order, for NAV.
-    // NAV must come after NUM and SYM so it wins over them.
+    // Hold Tab (SYM, left middle thumb) + Enter (NUM, right middle thumb)
+    // together, in any order, for FUN. FUN must come after NUM and SYM.
     conditional_layers {
         compatible = "zmk,conditional-layers";
-        num_sym_nav {
+        num_sym_fun {
             if-layers = <NUM SYM>;
-            then-layer = <NAV>;
+            then-layer = <FUN>;
         };
     };
 
@@ -123,7 +123,7 @@
                      &kp Q            &kp W            &kp F            &kp P             &kp B           &kp J      &kp L             &kp U            &kp Y            &kp SQT
                      &hml LCTRL A     &hml LALT R      &hml LGUI S      &hml LSHFT T      &kp G           &kp M      &hmr RSHFT N      &hmr RGUI E      &hmr RALT I      &hmr RCTRL O
     &lt FUN MINUS    &kp Z            &kp X            &kp C            &kp D             &kp V           &kp K      &kp H             &kp COMMA        &kp DOT          &kp FSLH        &kp SEMI
-                                      &mt HYPER ESC    &kp TAB          &lt NAV SPACE     &lt NUM BSPC    &lt SYM RET  &mt HYPER DEL
+                                      &mt HYPER ESC    &lt SYM TAB      &lt NAV SPACE     &kp BSPC        &lt NUM RET  &mt HYPER DEL
             >;
         };
 
@@ -132,8 +132,8 @@
             bindings = <
                      &kp STAR         &kp N7           &kp N8           &kp N9            &kp PLUS        &none      &none             &none            &none            &none
                      &kp FSLH         &kp N4           &kp N5           &kp N6            &kp MINUS       &none      &kp RSHFT         &kp RGUI         &kp RALT         &kp RCTRL
-    &none            &kp COLON        &kp N1           &kp N2           &kp N3            &kp EQUAL       &none      &none             &none            &none            &none           &none
-                                      &kp COMMA        &kp DOT          &kp N0            &trans          &trans     &none
+    &kp COMMA        &kp COLON        &kp N1           &kp N2           &kp N3            &kp EQUAL       &none      &none             &none            &none            &none           &none
+                                      &kp DOT          &trans           &kp N0            &trans          &trans     &none
             >;
         };
 
@@ -166,7 +166,7 @@
                      &bt BT_SEL 0     &bt BT_SEL 1     &bt BT_SEL 2     &bt BT_SEL 3      &bt BT_CLR      &none      &kp F7            &kp F8           &kp F9           &kp F12
                      &kp C_PREV       &kp C_VOL_DN     &kp C_PP         &kp C_VOL_UP      &kp C_NEXT      &none      &kp F4            &kp F5           &kp F6           &kp F11
     &trans           &kp C_MUTE       &kp C_BRI_DN     &kp C_BRI_UP     &kp M_SHOT          &to GAME        &none      &kp F1            &kp F2           &kp F3           &kp F10         &bootloader
-                                      &bootloader      &none            &none             &none           &none      &none
+                                      &bootloader      &trans           &none             &none           &trans     &none
             >;
         };
 
