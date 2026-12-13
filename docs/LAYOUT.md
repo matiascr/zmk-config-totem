@@ -8,7 +8,7 @@ Legend: `ctl/A` = tap A, hold Ctrl. `⌘ ⌥ ⌃ ⇧` = Cmd, Opt, Ctrl, Shift. `
 ## BASE (Colemak-DH)
 ```
          Q      W      F      P      B   |   J      L      U      Y      '
-       ⌃/A    ⌥/R    ⌘/S    ⇧/T      G   |   M    ⇧/N    ⌘/E    ⌥/I    ⌃/O
+       ⌘/A    ⌥/R    ⌃/S    ⇧/T      G   |   M    ⇧/N    ⌃/E    ⌥/I    ⌘/O
 FUN/-    Z      X      C      D      V   |   K      H      ,      .      /      ;
             ✦/Esc  SYM/Tab  Space        |   Bksp  NUM/Ent  ✦/Del
 ```
